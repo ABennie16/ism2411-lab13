@@ -1,3 +1,8 @@
+#1. A boolean filter checks each row for a true/false condition and only keeps the rows that pass, like grabbing just the South rows.
+#2. df["revenue"] gives you a single column of values (a Series), and df[["revenue"]] gives you a mini table (a DataFrame). It matters when something expects a table, like a machine learning model.
+#3. With pandas I can rerun the same script on new data in seconds, instead of redoing everything by hand in Excel.
+
+
 print("--- Exercise 1 ---")
 
 import pandas as pd
