@@ -1,0 +1,19 @@
+print("--- Exercise 1 ---")
+
+import pandas as pd
+
+df = pd.read_csv('data/retail_sales.csv')
+
+print(df.shape)
+print(df.head())
+print(df.columns.tolist())
+print(df.dtypes)
+
+print("--- Exercise 2 ---")
+
+south = df[df['region'] == 'South']
+
+print(len(south))
+print(south.head())
+
+
